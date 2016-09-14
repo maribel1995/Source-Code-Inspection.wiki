@@ -69,9 +69,29 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <td>Pontos de Extensão</td>
 <td>N/D</td>
 </tr>
-</table>	
+</table>
 
-Fluxo Principal
+<table>
+<th colsplan="2">Fluxo Principal</th>
+<tr>
+   <td>Identificador</td>
+   <td>CSU01</td>
+</tr>
+<tr>
+<td>Nome</td>
+<td>Inserir dinheiro</td>
+</tr>
+<tr>
+<td>Atores</td>
+<td>Cliente</td>
+</tr>
+<tr>
+<td>Sumário</td>
+<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td>
+</tr>
+</table>		
+
+
 Ações do Ator	Ações do Sistema
 1. O Cliente insere uma nota de papel-moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
