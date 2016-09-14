@@ -1,6 +1,6 @@
 ###TICKET MACHINE - INSPEÇÃO
 ###PROF. CALEBE DE PAULA BIANCHINI
-#### # # DATA DE ENTREGA: ---
+####DATA DE ENTREGA: ---
 
 ***
 
@@ -12,36 +12,64 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ## 1.1	Catálogo dos Atores
 <table>
 <tr>
-<td>Ator</td>
-<td>Descrição</td>
+   <td>Ator</td>
+   <td>Descrição</td>
 </tr>
 <tr>
-
+   <td>Cliente</td>
+   <td>Usuário da máquina de vender bilhetes</td>
 </tr>
 </table>
-	
-Cliente	Usuário da máquina de vender bilhetes.
 
-
-1.2	Diagrama dos Casos de Uso
+## 1.2	Diagrama dos Casos de Uso
 
  
 
 
-1.3	Especificação dos Casos de Uso
+## 1.3	Especificação dos Casos de Uso
 
-1.3.1	CSU01 – Inserir dinheiro
-
-Identificador	CSU01
-Nome	Inserir dinheiro
-Atores	Cliente
-Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
-Complexidade	Médio
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	O valor inserido é adicionado ao saldo total disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
+### 1.3.1	CSU01 – Inserir dinheiro
+<table>
+<tr>
+   <td>Identificador</td>
+   <td>CSU01</td>
+</tr>
+<tr>
+<td>Nome</td>
+<td>Inserir dinheiro</td>
+</tr>
+<tr>
+<td>Atores</td>
+<td>Cliente</td>
+</tr>
+<tr>
+<td>Sumário</td>
+<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td>
+</tr>
+<tr>
+<td>Complexidade</td>
+<td>Médio</td>
+</tr>
+<tr>
+<td>Regras de Negócio</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pré-condições</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pós-condição</td>
+<td>O valor inserido é adicionado ao saldo total disponível.</td>
+</tr>
+<tr>
+<td>Pontos de Inclusão</td>
+<td>N/D</td>
+</tr>
+<td>Pontos de Extensão</td>
+<td>N/D</td>
+</tr>
+</table>	
 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
