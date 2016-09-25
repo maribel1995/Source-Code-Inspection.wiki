@@ -91,8 +91,10 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 </tr>
 </table>		
 
-
-Ações do Ator	Ações do Sistema
+<table>
+<tr>
+<td>Ações do Ator</td>	
+<td>Ações do Sistema</td>
 1. O Cliente insere uma nota de papel-moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
 	3. O Sistema valida a nota de papel-moeda inserida.
@@ -106,7 +108,7 @@ Ações do Ator	Ações do Sistema
 	2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.
 3. O Cliente retira a nota de papel-moeda.	
 	4. Volta ao passo 6 do Fluxo Principal.
-
+</table>
 
 1.3.2	CSU02 – Solicitar bilhete
 
