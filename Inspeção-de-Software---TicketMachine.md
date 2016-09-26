@@ -178,7 +178,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 </tr>
 <tr>
 <td>Pós-Condição</td>
-<td>Um bilhete é impresso e seu valor é debitado do saldo disponível.</td>
+<td>Um ou mais bilhetes são impressos e seu valor é debitado do saldo disponível.</td>
 </tr>
 <tr>
 <td>Pontos de Inclusão</td>
