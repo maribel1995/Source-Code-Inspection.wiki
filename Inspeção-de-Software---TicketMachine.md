@@ -299,37 +299,34 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 </tr>
 <table>
 
-### 1.4	Protótipos
+1.4	Protótipos
 
-### 1.4.1	Tela principal
+1.4.1	Tela principal
+
+2	Projeto Orientado a Objetos
+
+2.1	Diagrama de Classes Principal
+
+
+2.2	Diagrama de Classes de interação
+
+ 
+2.3	Diagrama de Seqüência – Inserir dinheiro
 
  
 
-
-## 2	Projeto Orientado a Objetos
-
-### 2.1	Diagrama de Classes Principal
-
-
-### 2.2	Diagrama de Classes de interação
-
- 
-### 2.3	Diagrama de Seqüência – Inserir dinheiro
+2.4	Diagrama de Seqüência – Solicitar bilhete
 
  
 
-### 2.4	Diagrama de Seqüência – Solicitar bilhete
-
- 
-
-### 2.5	Diagrama de Seqüência – Solicitar troco
+2.5	Diagrama de Seqüência – Solicitar troco
 
  
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
-## 3	Inspeção
+3	Inspeção
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
