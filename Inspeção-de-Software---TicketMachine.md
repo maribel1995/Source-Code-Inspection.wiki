@@ -7,7 +7,7 @@
 
 ## 1	Engenharia de Requisitos
 
-As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantém uma soma total da quantidade de dinheiro que coletou durante toda sua operação do dia.
 
 ## 1.1	Catálogo dos Atores
 <table>
@@ -142,7 +142,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 </tr>
 <tr>
 <td></td>
-<td>4. Volta ao passo 6 do Fluxo Principal.</td>
+<td>4. Volta ao passo 1 do Fluxo Principal.</td>
 </tr>
 </table>
 
@@ -162,7 +162,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 </tr>
 <tr>
 <td>Sumário</td>
-<td>Um único bilhete de transporte é impresso.</td>
+<td>Um ou mais bilhetes de transporte é impresso.</td>
 </tr>
 <tr>
 <td>Complexidade</td>
@@ -395,6 +395,7 @@ Crie um relatório com o resultado da inspeção deste documento. Liste os defei
 <td>Dados</td>
 <td>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz).</td>
 </tr>
+</table>
 
 ## 4	Referências
 
